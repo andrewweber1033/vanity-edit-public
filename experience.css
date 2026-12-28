@@ -1,0 +1,12 @@
+[hidden]{display:none!important}
+details#evidence,fieldset,.diff,details:has(#pans){margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:14px}
+fieldset label:has(input[type=checkbox]){display:inline-block;margin-right:10px}
+.diff,pre{white-space:pre-wrap;max-height:46vh;overflow:auto;overflow-wrap:anywhere}
+input[type=checkbox]{width:1.1em;accent-color:var(--red)}
+.chip{display:inline-block;border-radius:50%;width:26px;height:26px;border:1px solid var(--line)}
+.scan-response button,fieldset input,details input,details,select,article,main,pre,.two>*{min-width:0;max-width:100%}
+.scan-response button{overflow-wrap:anywhere}
+#status{overflow-wrap:anywhere}
+#note button{margin:5px}
+:focus-visible{outline:3px solid #94365c;outline-offset:3px}
+@media(max-width:700px){.two{display:grid;grid-template-columns:minmax(0,1fr)}header nav{width:100%;overflow:auto}dialog{max-width:96vw}}
